@@ -86,7 +86,7 @@ module.exports = {
 Then you can use it like this: `sqs-grep -q Queue --body Error --moveTo OtherQueue --scriptFile script.js`
 
 # Sample use-case: Including new npm modules
-Imagine that you want to use the `Moment.js` library in your custom script. You can do that by declaring your script as a full-blown NodeJS module:
+Imagine that you want to use the [Moment.js](https://momentjs.com/) library in your custom script. You can do that by declaring your script as a full-blown NodeJS module:
 
 ```sh
 mkdir my-script
