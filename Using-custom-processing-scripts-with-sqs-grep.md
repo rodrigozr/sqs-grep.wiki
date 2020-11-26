@@ -41,8 +41,8 @@ All hooks will be bound to the [SqsGrep](https://github.com/rodrigozr/sqs-grep/b
 
 All hooks can also be defined as an **async function** or a function which returns a Promise and sqs-grep will properly handle them using `await`.
 
-# NodeJS `require()` support
-User scripts are free to `require()` standard NodeJS modules normally, including local npm modules declared in an optional `package.json` file in the same directory of your script.
+# Node.js `require()` support
+User scripts are free to `require()` standard Node.js modules normally, including local `npm` modules declared in an optional `package.json` file in the same directory of your script.
 
 User scripts can also call `sqs_grep_require()` to load custom modules included in sqs-grep
 [package.json](https://github.com/rodrigozr/sqs-grep/blob/master/package.json), under the `dependencies` section.
