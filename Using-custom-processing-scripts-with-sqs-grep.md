@@ -1,6 +1,6 @@
 `sqs-grep` supports custom message processing by providing a script file with the `--scriptFile` option.
 
-Script files are [NodeJS modules](https://www.w3schools.com/nodejs/nodejs_modules.asp), written in JavaScript, and they will be directly loaded by sqs-grep.
+Script files are [Node.js modules](https://www.w3schools.com/nodejs/nodejs_modules.asp), written in JavaScript, and they will be directly loaded by sqs-grep.
 This means that you should **NEVER** use scripts from unknown sources, since those scripts will have
 full access to your computer.
 
@@ -86,7 +86,7 @@ module.exports = {
 Then you can use it like this: `sqs-grep -q Queue --body Error --moveTo OtherQueue --scriptFile script.js`
 
 # Sample use-case: Including new npm modules
-Imagine that you want to use the [Moment.js](https://momentjs.com/) library in your custom script. You can do that by declaring your script as a full-blown NodeJS module:
+Imagine that you want to use the [Moment.js](https://momentjs.com/) library in your custom script. You can do that by declaring your script as a full-blown `Node.js` module:
 
 ```sh
 mkdir my-script
