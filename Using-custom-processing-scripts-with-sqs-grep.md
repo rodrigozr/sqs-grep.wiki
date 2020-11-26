@@ -9,7 +9,7 @@ full access to your computer.
 ```js
 module.exports = {
     /**
-     * Called right before an SQS message is read from the queue, and before any further processing is done.
+     * Called right after an SQS message is read from the queue, and before any further processing is done.
      * The script is free to modify the message body and/or attributes, and those changes will be considered
      * by sqs-grep when further processing the message (such as determining wether it is a match or not, and
      * copying the message to other queues)
