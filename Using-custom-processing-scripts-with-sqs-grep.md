@@ -73,7 +73,7 @@ const { ungzip } = sqs_grep_require('node-gzip');
 
 module.exports = {
     async preProcessMessage(message) {
-        message.OriginalBody = Body;
+        message.OriginalBody = message.Body;
         const body = await ungzip(Buffer.from(message.Body, 'base64'));
         message.Body = body.toString('utf-8');
     },
